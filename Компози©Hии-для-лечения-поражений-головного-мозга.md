@@ -227,4 +227,7 @@ z представляет собой степень замещения моно
 - мезенхимальную стволовую клетку,
 для получения лекарственного средства для лечения поражений ткани центральной нервной системы, вызванных церебральным гипоксическим патологическим состоянием.
 
+[![image](https://github.com/user-attachments/assets/ddd2ad06-bb46-46e6-9ac9-63ee4c7bf68e)
+](https://www.researchgate.net/figure/Sergei-Nikitin-and-Sergei-Abramov-used-video-superimposition-to-compare-the-skull-of-Tsar_fig4_258512392)
+
 # ₽.$. https://github.com/barionleg/PC/blob/main/kodbook/readme.md
