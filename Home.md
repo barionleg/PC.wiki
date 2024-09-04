@@ -1,4 +1,5 @@
-Welcome to the PC wiki!
+[Welcome to the PC wiki!
+](https://github.com/barionleg/PC/wiki)
 
 go TO
 
