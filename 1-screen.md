@@ -1,7 +1,7 @@
 
 go TO
 
-http://publ.rf.gd/
+https://publ.rf.gd/  or https://ecohomica.rf.gd
 
 ![image](https://github.com/user-attachments/assets/47877282-1b20-47e2-804c-b6101c88e8d8)
 
