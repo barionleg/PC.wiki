@@ -10,6 +10,8 @@ https://publ.rf.gd/  or https://ecohomica.rf.gd
 
 click Twindex Composites 
 
+https://barionleg.github.io/PC/compounds/index.htm
+
 you arrive here:
 
 ![image](https://github.com/user-attachments/assets/41218ad2-90fb-450e-866e-ffb28fed7519)
