@@ -1,4 +1,6 @@
-https://github.com/aibolem/periodic-table-1/wiki/₾itbook
+https://github.com/aibolem/periodic-table-1/wiki/gitbook
+
+₾itbook
 
 
 
