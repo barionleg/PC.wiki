@@ -82,3 +82,4 @@ https://ru.wikipedia.org/wiki/Пуантилизм
 ![image](https://github.com/user-attachments/assets/b49bf9b3-a2f7-465e-9f62-c18f5a72c4ae)
 
 
+see: https://github.com/barionleg/text-synesthesia_Austereich/wiki
