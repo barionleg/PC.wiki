@@ -1,3 +1,5 @@
+[00a_spectraleindex.html](https://aibolem.github.io/00/a_spect/raleindex.html)
+
 ![image](https://github.com/barionleg/PC/assets/102619282/b9170729-06ad-4963-889f-ccd72510a745)
 ![image](https://github.com/barionleg/PC/assets/102619282/186bd534-ad3c-42d7-ba2e-80e1bb2d8e85)
 ![image](https://github.com/barionleg/PC/assets/102619282/87bbaaa9-17bc-4ca7-bc4b-7d00e09281fd)
