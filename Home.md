@@ -3,6 +3,8 @@
 
 7000 რაღაც კომპოსიტი, семь тысяч счемтО схемтО композитОв Arrive in same phormat форматъ 
 
+lokalt: L:\PhichturPes\6228
+
 https://barionleg.github.io/PC/compounds/A/index.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/676f08cd-3f14-4b8b-857a-a483df67e07f" />
