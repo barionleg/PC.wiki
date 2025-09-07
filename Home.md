@@ -1,5 +1,9 @@
-[Welcome to the PC wiki!
-](https://github.com/barionleg/PC/wiki)
+[Welcome to the PC wiki!](https://github.com/barionleg/PC/wiki)
+
+https://barionleg.github.io/PC/compounds/A/index.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7cce426e-cdb8-4f65-a125-c3eb81638905" />
+
 
 lokalt: file:///E:/Users/**/Desktop/Rootable/**/wiki/compounds/indexXI.html
 
