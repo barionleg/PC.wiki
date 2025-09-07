@@ -1,6 +1,8 @@
 [Welcome to the PC wiki!
 ](https://github.com/barionleg/PC/wiki)
 
+lokalt: file:///E:/Users/**/Desktop/Rootable/**/wiki/compounds/indexXI.html
+
 7000 რაღაც კომპოსიტი, семь тысяч счемтО схемтО композитОв Arrive in same phormat форматъ 
 
 lokalt: L:\PhichturPes\6228
