@@ -2,7 +2,7 @@
 
 lokalt: file:///E:/Users/**/Desktop/Rootable/**/wiki/compounds/indexXI.html
 
-list of cf lokalt:  file:///E:/Users/B2/Desktop/cuneiform/List%20of%20cuneiform%20signs%20-%20Wikipedia.html
+list of cf lokalt:  file:///E:/Users/**/Desktop/cuneiform/List%20of%20cuneiform%20signs%20-%20Wikipedia.html
 
 <img width="736" height="475" alt="image" src="https://github.com/user-attachments/assets/0df95936-ceed-491d-9f0d-48ea0676db1e" />
 
