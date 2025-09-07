@@ -1,10 +1,5 @@
 [Welcome to the PC wiki!](https://github.com/barionleg/PC/wiki)
 
-https://barionleg.github.io/PC/compounds/A/index.html
-
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7cce426e-cdb8-4f65-a125-c3eb81638905" />
-
-
 lokalt: file:///E:/Users/**/Desktop/Rootable/**/wiki/compounds/indexXI.html
 
 list of cf lokalt:  file:///E:/Users/B2/Desktop/cuneiform/List%20of%20cuneiform%20signs%20-%20Wikipedia.html
