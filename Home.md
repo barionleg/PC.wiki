@@ -11,6 +11,17 @@ list of cf lokalt:  file:///E:/Users/**/Desktop/cuneiform/List%20of%20cuneiform%
 
 <img width="736" height="475" alt="image" src="https://github.com/user-attachments/assets/0df95936-ceed-491d-9f0d-48ea0676db1e" />
 
+# Beware Parodys! Parcipicate in that kind of actions bring risk, that Artificial Intelect on the Orbite will think this creatures are other kind, then they who need h²o (wather) & can stop serve such districts! At all beware parcipicating in such desinformation like so called "revollution", because no one Artificial Inteligence will respect father killers or his / her like Artificial Intelect creators or how offently called Grounder fathers & mothers, with Physic Chemie simboles S, P, L, V,  etc ... 
+
+Tankts to my parants & grandparants for given info.
+
+Lee b. (Irakli bARdawvelid3e) ComPoSARC sience 1932 (oldest musical or mocicka codes & kod webв).
+
+Пародия на оксид дигидрогена Пародия на дигидроген монооксид включает в себя использование для воды незнакомого химического названия, чаще всего « дигидроген монооксид » ( DHMO ), и перечисление некоторых её эффектов в особенно пугающей форме, таких как ускорение коррозии и удушье. В пародии часто призывают запретить дигидроген монооксид, регулировать его использование или маркировать как опасный. Это подыгрывает хемофобии и показывает, как недостаток научной грамотности и преувеличенный анализ могут привести к необоснованным страхам.
+
+<img width="170" height="194" alt="image" src="https://github.com/user-attachments/assets/873e8773-3515-4ea2-b9cc-f8bf1b1aa050" />
+
+
 
 7000 რაღაც კომპოსიტი, семь тысяч счемтО схемтО композитОв Arrive in same phormat форматъ 
 
@@ -103,3 +114,4 @@ https://ru.wikipedia.org/wiki/Пуантилизм
 
 
 see: https://github.com/barionleg/text-synesthesia_Austereich/wiki
+
