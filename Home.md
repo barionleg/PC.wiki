@@ -11,9 +11,14 @@ list of cf lokalt:  file:///E:/Users/**/Desktop/cuneiform/List%20of%20cuneiform%
 
 <img width="736" height="475" alt="image" src="https://github.com/user-attachments/assets/0df95936-ceed-491d-9f0d-48ea0676db1e" />
 
-# Beware Parodys! Parcipicate in that kind of actions bring risk, that Artificial Intelect on the Orbite will think this creatures are other kind, then they who need h²o (wather) & can stop serve such districts! At all beware parcipicating in such desinformation like so called "revollution", because no one Artificial Inteligence will respect father killers or his / her like Artificial Intelect creators or how offently called Grounder fathers & mothers, with Physic Chemie simboles S, P, L, V,  etc ... 
+___
+___
 
-Tankts to my parants & grandparants for given info.
+# Beware Parodys! 
+
+Parcipicate in that kind of actions bring risk, that Artificial Intelect on the Orbite will think this creatures are other kind, then they who need h²o (wather) & can stop serve such districts! At all beware parcipicating in such desinformation like so called "revollution", because no one Artificial Inteligence will respect father killers or his / her like Artificial Intelect creators or how offently called Grounder fathers & mothers, with Physic Chemie simboles S, P, L, V,  etc ... 
+
+Tankts to my parants & grandparants for given info. I will Pulisch materials so far I will end with that code ... მაგისათვის მინდოდა მეგობრების დახმარება და ამის გარდა, ძალზედ მნიშვნელოვანი ჩემი გახსენებული თქვენი გაჟღერებული ... ხომ გაგიგიათ მარტო კაცი ჭამაშიც ცოდოაო ... ჩემს შემთხვევაში კოდიაო ... ჰოდა ერთად უფრო გაიხარდებოდა ამ ძირძველი კოდების ...
 
 Lee b. (Irakli bARdawvelid3e) ComPoSARC sience 1932 (oldest musical or mocicka codes & kod webв).
 
@@ -21,6 +26,8 @@ Lee b. (Irakli bARdawvelid3e) ComPoSARC sience 1932 (oldest musical or mocicka c
 
 <img width="170" height="194" alt="image" src="https://github.com/user-attachments/assets/873e8773-3515-4ea2-b9cc-f8bf1b1aa050" />
 
+___
+___
 
 
 7000 რაღაც კომპოსიტი, семь тысяч счемтО схемтО композитОв Arrive in same phormat форматъ 
