@@ -12,6 +12,13 @@ releases:
 
 https://github.com/uoxyc/moc.orbiter/releases/tag/060929
 
+[RTg radioisotope thermoelectric generator](https://ru.wikipedia.org/wiki/Радиоизотопный_термоэлектрический_генератор)
+
+[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f97b16a6-648a-4a8d-8d1c-7675884420d9" />
+](https://www.youtube.com/watch?v=l-Puj0uyCAg)
+
+https://www.youtube.com/watch?v=l-Puj0uyCAg
+
 
 # based on template: Composarc barionleg Ci TemP
 
