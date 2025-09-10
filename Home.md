@@ -20,6 +20,13 @@ RewriteRule ^(.*)$ $1.html [NC,L]
 
 ```
 
+about:  https://www.eukhost.com/kb/how-to-remove-html-from-url/
+
+about: https://stackoverflow.com/questions/16919526/how-to-link-to-pages-without-the-html-extension
+
+___
+___
+
 list of cf lokalt:  file:///E:/Users/**/Desktop/cuneiform/List%20of%20cuneiform%20signs%20-%20Wikipedia.html
 
 <img width="736" height="475" alt="image" src="https://github.com/user-attachments/assets/0df95936-ceed-491d-9f0d-48ea0676db1e" />
