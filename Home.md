@@ -7,6 +7,19 @@
 
 lokalt: file:///E:/Users/**/Desktop/Rootable/**/wiki/compounds/indexXI.html
 
+# to open without .html to writhe every time, have to create .htaccess file with following credentials
+
+```
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteCond %{REQUEST_FILENAME}\.html -f
+
+RewriteRule ^(.*)$ $1.html [NC,L]
+
+```
+
 list of cf lokalt:  file:///E:/Users/**/Desktop/cuneiform/List%20of%20cuneiform%20signs%20-%20Wikipedia.html
 
 <img width="736" height="475" alt="image" src="https://github.com/user-attachments/assets/0df95936-ceed-491d-9f0d-48ea0676db1e" />
