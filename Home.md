@@ -24,6 +24,28 @@ about:  https://www.eukhost.com/kb/how-to-remove-html-from-url/
 
 about: https://stackoverflow.com/questions/16919526/how-to-link-to-pages-without-the-html-extension
 
+## About pagination: https://getbootstrap.com/docs/4.0/components/pagination/
+
+## About pagination style: https://getbootstrap.com/docs/4.0/getting-started/introduction/
+
+```
+<nav aria-label="...">
+  <ul class="pagination">
+<!--<li class="page-item disabled"><span class="page-link">Previous</span></li>-->
+	<li class="page-item"><a class="page-link" href="indexX.html">Previous</a></li>
+    <li class="page-item"><a class="page-link" href="indexXII.html">XIII</a></li>
+	<li class="page-item"><a class="page-link" href="indexXII.html">XII</a></li>
+    <li class="page-item active"><span class="page-link">XIII<span class="sr-only">(current)</span></span></li>
+	<li class="page-item"><a class="page-link" href="indexXIV.html">XIV</a></li>
+    <li class="page-item"><a class="page-link" href="indexXV.html">XV</a></li>
+    <li class="page-item"><a class="page-link" href="indexXVI.html">Next</a></li>
+<!--<li class="page-item disabled"><span class="page-link">Next</span></li>-->
+  </ul>
+</nav>
+ 
+
+```
+
 ___
 ___
 
