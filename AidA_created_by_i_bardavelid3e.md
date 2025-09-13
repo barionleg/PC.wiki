@@ -15,3 +15,9 @@ https://ru.wikipedia.org/wiki/Энергия_связи
 
 
 <img width="400" height="259" alt="image" src="https://github.com/barionleg/PC/blob/main/aida/img/Atomkernbindungsenergie_RK01-ru.svg" />
+
+
+
+https://aibolem.github.io/00/a_spect/ru/md3/isotoppgeot.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e0e43efa-82d9-4891-b465-10a28ca71320" />
