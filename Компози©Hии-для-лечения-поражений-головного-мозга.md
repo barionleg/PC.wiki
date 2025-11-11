@@ -230,4 +230,16 @@ z представляет собой степень замещения моно
 [![image](https://github.com/user-attachments/assets/ddd2ad06-bb46-46e6-9ac9-63ee4c7bf68e)
 ](https://www.researchgate.net/figure/Sergei-Nikitin-and-Sergei-Abramov-used-video-superimposition-to-compare-the-skull-of-Tsar_fig4_258512392)
 
+# [EMERALd](https://en.wikipedia.org/wiki/Emerald) = m.р.у.д. = m.Р.λ.Д. = ИЗУmРλД 
+
+<img width="330" height="273" alt="image" src="https://github.com/user-attachments/assets/57d957b2-fa68-487d-9396-0a9dab91e817" />
+
+[Vad är lambda i fysik? Inom fysiken för elektriska fält anger lambda ibland den linjära laddningstätheten för en enhetlig linje av elektrisk laddning (mätt i coulombs per meter). I formell språkteori och inom datavetenskap betecknar lambda den tomma strängen.](https://sv.wikipedia.org/wiki/Lambda)
+
+[Что такое лямбда в физике? В физике электрических полей лямбда иногда обозначает линейную плотность заряда однородной линии электрического заряда (измеряемую в кулонах на метр) . В теории формального языка и информатике лямбда обозначает пустую строку.](https://ru.wikipedia.org/wiki/Лямбда)
+
+[ДвÅРМУЗискიㅎ🎶 ©lÅssic = ClÅßI©იRµ Mocikვაა ](https://github.com/composarc/react-force-graph/wiki) 
+
+Classic Musicwaves Hou©e µ.b. &² ოჯახიჼ'"'"'   
+
 # ₽.$. https://github.com/barionleg/PC/blob/main/kodbook/readme.md
