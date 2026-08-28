@@ -9,3 +9,18 @@
 
 Linear Sound 
 1 Sek
+
+___
+___
+
+### DriveToWeb alternative:
+
+https://tiiny.host/blog/google-drive-hosting-alternative/
+
+___
+___
+
+# whole Composites package on ww1.1881 drive
+
+# lokalt: H:\Users\**\Desktop\pootable\ptable\ptable**\wiki\compounds
+
