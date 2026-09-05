@@ -1,5 +1,12 @@
 [Welcome to the PC wiki!](https://github.com/barionleg/PC/wiki)
 
+# [How it was made](https://youtu.be/JRiqoVKrIHM)
+
+https://youtu.be/JRiqoVKrIHM
+
+<img width="4000" height="2240" alt="composites_6000_15799" src="https://github.com/user-attachments/assets/b9b8be43-72bd-4d3d-b529-116de11f6df7" />
+
+
 # page XI of over 30 pages of COMPOSITES ART of my roots ...
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/343619d1-c07b-4f50-b70c-cdd02faf9878" />
