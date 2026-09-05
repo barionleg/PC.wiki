@@ -1,8 +1,8 @@
 [Welcome to the PC wiki!](https://github.com/barionleg/PC/wiki)
 
-# [How it was made](https://youtu.be/JRiqoVKrIHM)
+# [How it was made I](https://youtu.be/JRiqoVKrIHM)      [How it was made II, afterlist](https://youtu.be/aiBVwJnyXvE)
 
-https://youtu.be/JRiqoVKrIHM
+https://youtu.be/JRiqoVKrIHM                              https://youtu.be/aiBVwJnyXvE
 
 <img width="400" height="224" alt="composites_6000_15799" src="https://github.com/user-attachments/assets/b9b8be43-72bd-4d3d-b529-116de11f6df7" />
 
