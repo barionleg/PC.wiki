@@ -4,7 +4,7 @@
 
 https://youtu.be/JRiqoVKrIHM
 
-<img width="4000" height="2240" alt="composites_6000_15799" src="https://github.com/user-attachments/assets/b9b8be43-72bd-4d3d-b529-116de11f6df7" />
+<img width="400" height="224" alt="composites_6000_15799" src="https://github.com/user-attachments/assets/b9b8be43-72bd-4d3d-b529-116de11f6df7" />
 
 
 # page XI of over 30 pages of COMPOSITES ART of my roots ...
