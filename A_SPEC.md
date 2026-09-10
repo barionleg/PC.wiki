@@ -2,6 +2,13 @@
 
 lokalt: G:/Clones_github/A_SPEC/A_SPEc-gh-pages/A_SPEc-gh-pages/index.html
 
+
+
+https://aibolem.github.io/A_SPEc/barion_particles/index.html
+
+<img width="556" height="540" alt="image" src="https://github.com/user-attachments/assets/6ca9e9d2-faa6-48a6-979e-20db64cdf511" />
+
+
 lokalt kore:  K:\Users\**\Мой%20диск_K\particles_barion\index.html
 
 lokal: E:\Users\***\ძღაwnloads\A_SPEc-gh-pages
